@@ -1,0 +1,6 @@
+{
+  "name": "Buy vs. Rent",
+  "description": "Rent, Buy Now, or Buy Later? A 4-step quiz to help you decide what your next best steps are for building long-term wealth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
